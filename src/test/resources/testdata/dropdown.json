@@ -1,0 +1,9 @@
+{
+  "singleSelectOption": "Vue.js",
+  "multiSelectOptions": [
+    "Germany",
+    "India"
+  ],
+  "autocompleteQuery": "Bana",
+  "autocompleteOption": "Banana"
+}

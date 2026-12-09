@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Selenium Automation Suite" parallel="methods" thread-count="4">
+    <listeners>
+        <listener class-name="listeners.FrameworkListener"/>
+    </listeners>
+    <test name="Scripted QA Login Tests">
+        <classes>
+            <class name="tests.LoginTest"/>
+            <class name="tests.DropdownTest"/>
+        </classes>
+    </test>
+</suite>
